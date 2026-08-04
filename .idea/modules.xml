@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../NewPythonProject/.idea/NewPythonProject.iml" filepath="$PROJECT_DIR$/../NewPythonProject/.idea/NewPythonProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Pycharm.iml" filepath="$PROJECT_DIR$/.idea/Pycharm.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PythonProject/.idea/PythonProject.iml" filepath="$PROJECT_DIR$/../PythonProject/.idea/PythonProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../TestPyTest/.idea/TestPyTest.iml" filepath="$PROJECT_DIR$/../TestPyTest/.idea/TestPyTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../pythonexcel/.idea/pythonexcel.iml" filepath="$PROJECT_DIR$/../pythonexcel/.idea/pythonexcel.iml" />
+    </modules>
+  </component>
+</project>
